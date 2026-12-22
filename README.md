@@ -6,7 +6,7 @@
 
 make.fun entry for "Your Fridge Writes Your Dating Profile".
 
-> Swipe right if you like a man whose emotional availability matches my cris
+> Swipe right if you like a man whose emotional availability matches my vegetable crisper: utterly abandoned and liquefying into regret.
 
 ## Run it
 

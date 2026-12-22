@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY_TEXT = "Swipe right if you like a man whose emotional availability matches my cris"
+ENTRY_TEXT = "Swipe right if you like a man whose emotional availability matches my vegetable crisper: utterly abandoned and liquefying into regret."
 
 def main():
     output_dir = "/output"
